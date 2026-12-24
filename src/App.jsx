@@ -1771,7 +1771,7 @@ export default function NekoTyping() {
           <h1 style={{fontSize:40,fontWeight:900,color:T.textMain,margin:"4px 0 0",
             textShadow:"0 3px 0 #FFE4CC, 0 5px 10px rgba(255,140,66,0.3)",
             letterSpacing:1}}>
-            🐾 ねこあつめ
+            🐾 ねこ
           </h1>
           <h2 style={{fontSize:28,fontWeight:900,color:T.primary,margin:"0 0 14px",
             textShadow:"0 2px 0 #FFE4CC"}}>
